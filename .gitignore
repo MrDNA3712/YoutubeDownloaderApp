@@ -1,0 +1,78 @@
+# IDE files
+.idea/
+.gradle/
+local.properties
+.DS_Store
+
+# Build files
+build/
+app/build/
+captures/
+*.apk
+*.aab
+*.ap_
+*.apks
+*.aar
+*.jar
+*.output
+output.json
+
+# Signed Jar files
+*.jks
+*.keystore
+
+# Android Studio Profiling
+*.hprof
+*.snapshot
+
+# Local configuration files (sensitive information)
+secrets.properties
+
+# Google services (if you're not committing your google-services.json)
+# google-services.json
+
+# Misc
+.cxx/
+*.iml
+*~
+*.swp
+*.lock
+*.log
+
+# Android Studio specific
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/workspace.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries/
+.idea/gradle.xml
+.idea/misc.xml
+.idea/runConfigurations.xml
+.idea/vcs.xml
+
+# IntelliJ
+*.iws
+
+# Gradle buildSrc
+.gradle-build-action/
+.metadata_never_index
+
+# Kapt (Kotlin Annotation Processing Tool)
+*/build/generated/source/kapt/
+*/build/generated/source/kaptKotlin/
+
+# Android Test related
+*/build/outputs/androidTest-results/
+*/build/outputs/code_coverage/
+
+# For projects using CMake:
+cmake-build-*/
+
+# Jetpack Compose
+*/build/compose_compiler_reports/
+*/build/generated/res/google-services/
+
+# Spotless
+.gradle-spotless-cache/
